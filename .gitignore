@@ -1,0 +1,17 @@
+# Maven build output
+/target/
+
+# SQLite database files
+*.db
+
+# IntelliJ / VS Code project files
+.idea/
+*.iml
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
